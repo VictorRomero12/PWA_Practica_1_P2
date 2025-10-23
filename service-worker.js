@@ -1,4 +1,4 @@
-// Nombre de caché y archivos “shell” a precachear
+
 const CACHE_NAME = "mi-pwa-cache-v1";
 const ASSETS = [
   "/",
